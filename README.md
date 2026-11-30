@@ -1,4 +1,9 @@
+
 # ContainerizeApplication
+
+# Output
+
+<img width="899" height="472" alt="containerizeapplication_output" src="https://github.com/user-attachments/assets/5810fbb9-ff0f-4a27-a226-7cb7722ab818" />
 
 ## Project Overview
 
